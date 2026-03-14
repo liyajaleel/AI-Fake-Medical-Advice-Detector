@@ -1,0 +1,52 @@
+Example 1
+
+Input:
+Drinking lemon water cures cancer.
+
+Detected Entities:
+('lemon water', 'FOOD'), ('cancer', 'DISEASE')
+
+Classification:
+Misinformation
+
+Confidence Score:
+0.91
+
+Explanation:
+There is no scientific evidence that lemon water cures cancer.
+
+
+Example 2
+
+Input:
+Vaccines help prevent infectious diseases.
+
+Detected Entities:
+('Vaccines', 'TREATMENT'), ('infectious diseases', 'DISEASE')
+
+Classification:
+Medically Correct
+
+Confidence Score:
+0.88
+
+Explanation:
+Vaccines stimulate the immune system to protect against infectious diseases.
+
+
+Example 3
+
+Input:
+Eating raw garlic cures diabetes completely.
+
+Detected Entities:
+('garlic', 'FOOD'), ('diabetes', 'DISEASE')
+
+Classification:
+Misinformation
+
+Confidence Score:
+0.90
+
+Explanation:
+Garlic may support health but it cannot cure diabetes.
